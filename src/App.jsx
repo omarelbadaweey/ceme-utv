@@ -9,10 +9,10 @@ import { AnimatePresence } from "framer-motion";
 
 function App() {
   const [selectedCountry, setSelectedCountry] = useState({
-    code: "EG",
-    name: "مصر",
-    currency: "ج.م",
-    flag: "🇪🇬",
+    code: "SA",
+    name: "السعودية",
+    currency: "ر.س",
+    flag: "🇸🇦",
   });
 
   // handel country with props

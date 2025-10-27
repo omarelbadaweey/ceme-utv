@@ -13,6 +13,7 @@ import {
 import data from "../data.json";
 import Transition from "../components/Transition";
 import ScrollToTop from "../components/ScrollToTop";
+import { SiTether } from "react-icons/si";
 
 const PackageDetailsPage = ({ selectedCountry }) => {
   const { id } = useParams();
@@ -91,6 +92,20 @@ const PackageDetailsPage = ({ selectedCountry }) => {
         { type: "PayPal", email: "payment@company.com", name: "Company Name" },
       ],
     },
+    {
+  id: 5,
+  name: "USDT",
+  icon: SiTether, // لازم تكون مستوردها من react-icons/si
+  color: "from-green-400 to-green-600",
+  accounts: [
+    {
+      type: "USDT (Tether - TRC20)",
+      address: "TX9XoExampleWalletAddress1234",
+      name: "Company Name",
+    },
+  ],
+}
+
   ];
 
   const handlePaymentMethodClick = (method) => {

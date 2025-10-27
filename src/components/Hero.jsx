@@ -76,7 +76,7 @@ const Hero = () => {
                 style={{ animationDelay: "0.5s" }}
               >
                 <div className="text-2xl lg:text-3xl font-bold text-blue-400">
-                  +1000
+                  +10000
                 </div>
                 <div className="text-gray-400 text-sm lg:text-base">
                   قناة مباشرة
@@ -125,8 +125,8 @@ const Hero = () => {
               {/*image_content */}
               <div className="relative bg-gray-800 rounded-2xl p-4 lg:p-5 border border-gray-700 shadow-2xl">
                 <div className="w-full overflow-hidden h-64 md:h-80 lg:h-96 bg-gradient-to-br from-gray-700 to-gray-900 rounded-xl flex items-center justify-center border-2 border-dashed border-cyan-500/30">
-                  <div className="text-center space-y-3 lg:space-y-4 ">
-                    <img src="/ceme.jpg" alt="📱 صورة التطبيق<" />
+                  <div className="h-full text-center space-y-3 lg:space-y-4 ">
+                    <img src="/ceme1.jpg" className="h-full" alt="📱 صورة التطبيق" />
                   </div>
                 </div>
                 <div className="hidden lg:block absolute -top-4 -right-4 bg-cyan-500 text-white px-4 py-2 rounded-full text-sm font-bold animate-bounce">

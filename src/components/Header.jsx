@@ -9,12 +9,11 @@ import {
 } from "react-icons/fa";
 
 const Header = ({ onCountrySelect }) => {
-  const [selectedCountry, setSelectedCountry] = useState("EG");
+  const [selectedCountry, setSelectedCountry] = useState("SA");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isCountryDropdownOpen, setIsCountryDropdownOpen] = useState(false);
 
   const countries = [
-    { code: "EG", name: "مصر", currency: "ج.م", flag: "🇪🇬" },
     { code: "SA", name: "السعودية", currency: "ر.س", flag: "🇸🇦" },
     { code: "AE", name: "الإمارات", currency: "د.إ", flag: "🇦🇪" },
     { code: "US", name: "أمريكا", currency: "$", flag: "🇺🇸" },

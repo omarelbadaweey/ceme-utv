@@ -10,6 +10,7 @@ const PaymentMethodsSection = () => {
     { id: 5, name: "VISA Electron" },
     { id: 6, name: "MasterCard" },
     { id: 7, name: "PayPal" },
+    { id: 8, name: "USDT" },
   ];
 
   return (
